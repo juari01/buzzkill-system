@@ -1,0 +1,1 @@
+ALTER TABLE `customer` ADD `remarks` VARCHAR(128) NULL DEFAULT NULL AFTER `last_name`;

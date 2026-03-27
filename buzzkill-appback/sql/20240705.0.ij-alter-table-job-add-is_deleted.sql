@@ -1,0 +1,1 @@
+ALTER TABLE `job` ADD `is_deleted` BOOLEAN NOT NULL DEFAULT 0 AFTER `complete`;

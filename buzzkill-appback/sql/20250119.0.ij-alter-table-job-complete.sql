@@ -1,0 +1,1 @@
+ALTER TABLE `job` CHANGE `complete` `complete` TIMESTAMP(1) NULL DEFAULT NULL;

@@ -1,0 +1,1 @@
+ALTER TABLE `user` ADD `license_number`  varchar(16) DEFAULT NULL AFTER `hash`;

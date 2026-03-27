@@ -1,0 +1,23 @@
+CREATE TABLE `job` (
+  `job_id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `created` timestamp NULL DEFAULT current_timestamp(),
+  `updated` timestamp NULL DEFAULT current_timestamp() ON UPDATE current_timestamp(),
+  `customer_id` int(10) unsigned NOT NULL,
+  `property_id` int(10) unsigned NOT NULL,
+  `service_id` int(10) unsigned NOT NULL,
+  `price` decimal(8,2) DEFAULT NULL,
+  `start_datetime` datetime NOT NULL,
+  `end_datetime` datetime DEFAULT NULL,
+  `complete` tinyint(1) NOT NULL DEFAULT 0,
+  PRIMARY KEY (`job_id`),
+  KEY `created` (`created`),
+  KEY `updated` (`updated`),
+  KEY `customer_id` (`customer_id`),
+  KEY `property_id` (`property_id`),
+  KEY `service_id` (`service_id`),
+  KEY `start_datetime` (`start_datetime`),
+  KEY `complete` (`complete`),
+  CONSTRAINT `job_ibfk_1` FOREIGN KEY (`customer_id`) REFERENCES `customer` (`customer_id`),
+  CONSTRAINT `job_ibfk_2` FOREIGN KEY (`property_id`) REFERENCES `property` (`property_id`),
+  CONSTRAINT `job_ibfk_3` FOREIGN KEY (`service_id`) REFERENCES `service` (`service_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci

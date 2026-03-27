@@ -1,0 +1,2 @@
+INSERT INTO `security` (`security_id`, `created`, `updated`, `active`, `code`, `name`, `description`) VALUES ('2', current_timestamp(), current_timestamp(), '1', 'job_management', 'Jobs Management', 'Allow to edit the jobs.');
+INSERT INTO `security` (`security_id`, `created`, `updated`, `active`, `code`, `name`, `description`) VALUES ('3', current_timestamp(), current_timestamp(), '1', 'technician', 'Technician', 'Allow to complete the jobs.');

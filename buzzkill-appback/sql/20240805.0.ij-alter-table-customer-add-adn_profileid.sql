@@ -1,0 +1,1 @@
+ALTER TABLE `customer` ADD `adn_profileid` INT(12) DEFAULT NULL AFTER `flag_note`;

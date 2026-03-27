@@ -1,0 +1,1 @@
+ALTER TABLE `customer` ADD `flag_note` VARCHAR(128) NULL DEFAULT NULL AFTER `remarks`;

@@ -1,0 +1,1 @@
+ALTER TABLE `customer_payment_profile` ADD `card_type`  varchar(16) DEFAULT NULL AFTER `expire`;

@@ -1,0 +1,1 @@
+ALTER TABLE `customer_payment_profile` ADD `adn_paymentprofileid` INT(12) DEFAULT NULL AFTER `expire`;

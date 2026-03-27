@@ -1,0 +1,2 @@
+ALTER TABLE `xref_customer_subscription` ADD `property_id` INT(10) unsigned AFTER `subscription_id`,
+ADD CONSTRAINT `xref_customer_subscription_ibfk_3` FOREIGN KEY (`property_id`) REFERENCES `property` (`property_id`)
